@@ -11,8 +11,6 @@ build
 .vite
 
 # Environment
-.env
-.env.*
 !.env.example
 
 # Logs
@@ -25,7 +23,6 @@ pnpm-debug.log*
 # Editor / OS
 .DS_Store
 .idea
-.vscode/*
 !.vscode/settings.example.json
 *.swp
 *.swo
@@ -36,3 +33,7 @@ Thumbs.db
 .turbo
 coverage
 *.tsbuildinfo
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
